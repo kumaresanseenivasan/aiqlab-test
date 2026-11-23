@@ -1,0 +1,7 @@
+# Modified by OpenAI for the Northstar Tasks workshop.
+.DS_Store
+node_modules/
+*.sock
+*.log
+.codex-security/
+scan-results/
